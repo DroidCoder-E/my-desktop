@@ -16,5 +16,9 @@ function checkTime(i) {
     return i;
 }
 
-
+function datetime() {
+    const today = new Date();
+    let d = today.getDate();
+    document.getElementById('date').innerHTML = str(d);
+}
 
